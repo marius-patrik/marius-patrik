@@ -126,6 +126,7 @@ jobs:
           UMBRELLA_OWNER: ${{ github.repository_owner }}
           UMBRELLA_REPO: ${{ github.event.repository.name }}
           STRUCTURAL: ${{ steps.sync.outputs.structural }}
+          UMBRELLA_SYNC_ISSUE: ${{ vars.UMBRELLA_SYNC_ISSUE }}
         run: node .github/scripts/open-workspace-pr.ts
 
       - name: Report when nothing changed
