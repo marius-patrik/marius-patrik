@@ -122,6 +122,12 @@
 	branch = main
 	update = none
 
+[submodule "PersonalCode"]
+	path = _archive/_private/PersonalCode
+	url = https://github.com/marius-patrik/PersonalCode.git
+	branch = dev
+	update = none
+
 [submodule "rommie-old"]
 	path = _archive/_private/rommie-old
 	url = https://github.com/marius-patrik/rommie-old.git
@@ -192,12 +198,6 @@
 	path = _archive/Omnis
 	url = https://github.com/marius-patrik/Omnis.git
 	branch = main
-	update = none
-
-[submodule "PersonalCode"]
-	path = _archive/PersonalCode
-	url = https://github.com/marius-patrik/PersonalCode.git
-	branch = dev
 	update = none
 
 [submodule "data-agents-os"]
