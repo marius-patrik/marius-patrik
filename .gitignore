@@ -20,7 +20,7 @@
 !DarkFactory-core
 !DarkFactory-paper
 !DarkFactory-template
-!Omnis
+!MMO
 !Wrkbench
 !_archive/
 !_archive/_private/
@@ -32,6 +32,7 @@
 !_archive/_private/MediaStream
 !_archive/_private/MoneyMaker
 !_archive/_private/OASIS
+!_archive/_private/Omnis
 !_archive/_private/PersonalCode
 !_archive/_private/SkyAgent
 !_archive/_private/StatusLine
@@ -68,8 +69,6 @@
 !_data/_private/data-kimi
 !_data/_private/data-school
 !_data/_private/data-tax
-!_private/
-!_private/MMO
 !_templates/
 !_templates/_archive/
 !_templates/_archive/_private/
