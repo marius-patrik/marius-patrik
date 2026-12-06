@@ -30,7 +30,6 @@
 !_archive/_private/Cognition
 !_archive/_private/Fabrica
 !_archive/_private/LifeQuest
-!_archive/_private/MMO
 !_archive/_private/MediaStream
 !_archive/_private/MoneyMaker
 !_archive/_private/OASIS
@@ -69,6 +68,8 @@
 !_data/_private/data-kimi
 !_data/_private/data-school
 !_data/_private/data-tax
+!_private/
+!_private/MMO
 !_templates/
 !_templates/_archive/
 !_templates/_archive/_private/
@@ -89,3 +90,4 @@
 !_templates/_archive/_private/template-ts-monorepo
 !_templates/_archive/_private/template-ts-tui
 !_templates/_archive/_private/template-web-app
+!mcplex
