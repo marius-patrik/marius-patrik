@@ -110,6 +110,12 @@
 	branch = main
 	update = none
 
+[submodule "Omnis"]
+	path = _archive/_private/Omnis
+	url = https://github.com/marius-patrik/Omnis.git
+	branch = main
+	update = none
+
 [submodule "paes"]
 	path = _archive/_private/paes
 	url = https://github.com/marius-patrik/paes.git
@@ -243,11 +249,6 @@
 [submodule "data-tax"]
 	path = _data/_private/data-tax
 	url = https://github.com/marius-patrik/data-tax.git
-	branch = main
-
-[submodule "MMO"]
-	path = _private/MMO
-	url = https://github.com/marius-patrik/MMO.git
 	branch = main
 
 [submodule "template-agent-mcp"]
@@ -387,9 +388,9 @@
 	url = https://github.com/marius-patrik/mcplex.git
 	branch = main
 
-[submodule "Omnis"]
-	path = Omnis
-	url = https://github.com/marius-patrik/Omnis.git
+[submodule "MMO"]
+	path = MMO
+	url = https://github.com/marius-patrik/MMO.git
 	branch = main
 
 [submodule "Wrkbench"]
