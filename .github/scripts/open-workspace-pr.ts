@@ -27,6 +27,7 @@ import { REVIEW_LABEL, SYNC_BRANCH, git } from "./repo-index.ts";
 const OWNER = process.env.UMBRELLA_OWNER?.trim() || "marius-patrik";
 const SELF = process.env.UMBRELLA_REPO?.trim() || "marius-patrik";
 const STRUCTURAL = process.env.STRUCTURAL === "true";
+const SYNC_ISSUE = process.env.UMBRELLA_SYNC_ISSUE?.trim();
 
 async function main(): Promise<void> {
   const commits = git("log", "--oneline", `${git("rev-parse", "origin/main").trim()}..${SYNC_BRANCH}`)
@@ -101,6 +102,9 @@ function bodyFor(commits: string[]): string {
     "`_private/`, active and public at the repository root.",
     ""
   );
+  if (SYNC_ISSUE) {
+    lines.push(`Advances #${SYNC_ISSUE}`, "");
+  }
   return lines.join("\n");
 }
 

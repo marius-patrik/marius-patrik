@@ -92,12 +92,6 @@
 	branch = main
 	update = none
 
-[submodule "MMO"]
-	path = _archive/_private/MMO
-	url = https://github.com/marius-patrik/MMO.git
-	branch = main
-	update = none
-
 [submodule "MoneyMaker"]
 	path = _archive/_private/MoneyMaker
 	url = https://github.com/marius-patrik/MoneyMaker.git
@@ -257,6 +251,11 @@
 	url = https://github.com/marius-patrik/data-tax.git
 	branch = main
 
+[submodule "MMO"]
+	path = _private/MMO
+	url = https://github.com/marius-patrik/MMO.git
+	branch = main
+
 [submodule "template-agent-mcp"]
 	path = _templates/_archive/_private/template-agent-mcp
 	url = https://github.com/marius-patrik/template-agent-mcp.git
@@ -387,6 +386,11 @@
 [submodule "DarkFactory-template"]
 	path = DarkFactory-template
 	url = https://github.com/marius-patrik/DarkFactory-template.git
+	branch = main
+
+[submodule "mcplex"]
+	path = mcplex
+	url = https://github.com/marius-patrik/mcplex.git
 	branch = main
 
 [submodule "Wrkbench"]
