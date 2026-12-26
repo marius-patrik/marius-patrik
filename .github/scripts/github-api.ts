@@ -211,11 +211,21 @@ async function enumerateViaInstallation(): Promise<Repo[]> {
 // network read the sync performs per submodule, and it replaces cloning the
 // repository entirely.
 export async function headSha(owner: string, repo: string, branch: string): Promise<string | null> {
-  const commit = await request<{ sha: string }>(
-    "GET",
-    `/repos/${owner}/${repo}/commits/${encodeURIComponent(branch)}`
-  );
-  return commit?.sha ?? null;
+  try {
+    const commit = await request<{ sha: string }>(
+      "GET",
+      `/repos/${owner}/${repo}/commits/${encodeURIComponent(branch)}`
+    );
+    return commit?.sha ?? null;
+  } catch (error) {
+    // An empty repository answers 409 "Git Repository is empty", and a missing
+    // default branch answers 404. Both mean no head exists yet; callers defer
+    // the gitlink instead of fabricating a SHA. Anything else is a real failure.
+    if (error instanceof GitHubError && (error.status === 409 || error.status === 404)) {
+      return null;
+    }
+    throw error;
+  }
 }
 
 export async function getRepo(owner: string, repo: string): Promise<Repo | null> {

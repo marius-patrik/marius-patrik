@@ -2,395 +2,351 @@
 
 # list. Do not edit by hand; changes are overwritten by the next sync.
 
-# Lifecycle: active/public at category root; active/private under _private/;
+# Lifecycle: active/public at category root; active/private under private/;
 
-# archived/public under _archive/; archived/private under _archive/_private/.
+# archived/public under archive/; archived/private under archive/private/.
 
-# Categories: data-* -> _data/, template-* -> _templates/,
+# Categories: template-*/templates-super -> templates/,
 
-# agents-* -> _agents/, all others at the umbrella root.
+# agents-* -> agents/, all others (incl. private-*) at the umbrella root.
 
-# Special case: data-agents -> .agents at the umbrella root.
+# Special case: private-agents -> .agents at the umbrella root.
 
 # Run node .github/scripts/sync-workspace.ts --dry-run to preview.
 
-[submodule "agent-brain"]
-	path = _archive/_private/agent-brain
-	url = https://github.com/marius-patrik/agent-brain.git
-	branch = main
-	update = none
-
-[submodule "ams-old"]
-	path = _archive/_private/ams-old
-	url = https://github.com/marius-patrik/ams-old.git
-	branch = main
-	update = none
-
-[submodule "Andromeda-OLD"]
-	path = _archive/_private/Andromeda-OLD
-	url = https://github.com/marius-patrik/Andromeda-OLD.git
-	branch = main
-	update = none
-
-[submodule "andromeda-old-2"]
-	path = _archive/_private/andromeda-old-2
-	url = https://github.com/marius-patrik/andromeda-old-2.git
-	branch = main
-	update = none
-
-[submodule "Citizen"]
-	path = _archive/_private/Citizen
-	url = https://github.com/marius-patrik/Citizen.git
-	branch = main
-	update = none
-
-[submodule "Cognition"]
-	path = _archive/_private/Cognition
-	url = https://github.com/marius-patrik/Cognition.git
-	branch = main
-	update = none
-
-[submodule "Fabrica"]
-	path = _archive/_private/Fabrica
-	url = https://github.com/marius-patrik/Fabrica.git
-	branch = dev
-	update = none
-
-[submodule "genesis-old"]
-	path = _archive/_private/genesis-old
-	url = https://github.com/marius-patrik/genesis-old.git
-	branch = main
-	update = none
-
-[submodule "life-support"]
-	path = _archive/_private/life-support
-	url = https://github.com/marius-patrik/life-support.git
-	branch = main
-	update = none
-
-[submodule "LifeQuest"]
-	path = _archive/_private/LifeQuest
-	url = https://github.com/marius-patrik/LifeQuest.git
-	branch = main
-	update = none
-
-[submodule "livequest"]
-	path = _archive/_private/livequest
-	url = https://github.com/marius-patrik/livequest.git
-	branch = main
-	update = none
-
-[submodule "MediaStream"]
-	path = _archive/_private/MediaStream
-	url = https://github.com/marius-patrik/MediaStream.git
-	branch = main
-	update = none
-
-[submodule "messenger"]
-	path = _archive/_private/messenger
-	url = https://github.com/marius-patrik/messenger.git
-	branch = main
-	update = none
-
-[submodule "MoneyMaker"]
-	path = _archive/_private/MoneyMaker
-	url = https://github.com/marius-patrik/MoneyMaker.git
-	branch = main
-	update = none
-
-[submodule "mssgs"]
-	path = _archive/_private/mssgs
-	url = https://github.com/marius-patrik/mssgs.git
-	branch = main
-	update = none
-
-[submodule "OASIS"]
-	path = _archive/_private/OASIS
-	url = https://github.com/marius-patrik/OASIS.git
-	branch = main
-	update = none
-
-[submodule "Omnis"]
-	path = _archive/_private/Omnis
-	url = https://github.com/marius-patrik/Omnis.git
-	branch = main
-	update = none
-
-[submodule "paes"]
-	path = _archive/_private/paes
-	url = https://github.com/marius-patrik/paes.git
-	branch = main
-	update = none
-
-[submodule "paes-old"]
-	path = _archive/_private/paes-old
-	url = https://github.com/marius-patrik/paes-old.git
-	branch = main
-	update = none
-
-[submodule "PersonalCode"]
-	path = _archive/_private/PersonalCode
-	url = https://github.com/marius-patrik/PersonalCode.git
-	branch = dev
-	update = none
-
-[submodule "rommie-old"]
-	path = _archive/_private/rommie-old
-	url = https://github.com/marius-patrik/rommie-old.git
-	branch = main
-	update = none
-
-[submodule "singularity"]
-	path = _archive/_private/singularity
-	url = https://github.com/marius-patrik/singularity.git
-	branch = main
-	update = none
-
-[submodule "SkyAgent"]
-	path = _archive/_private/SkyAgent
-	url = https://github.com/marius-patrik/SkyAgent.git
-	branch = main
-	update = none
-
-[submodule "StatusLine"]
-	path = _archive/_private/StatusLine
-	url = https://github.com/marius-patrik/StatusLine.git
-	branch = master
-	update = none
-
-[submodule "sys"]
-	path = _archive/_private/sys
-	url = https://github.com/marius-patrik/sys.git
-	branch = main
-	update = none
-
-[submodule "templates-super"]
-	path = _archive/_private/templates-super
-	url = https://github.com/marius-patrik/templates-super.git
-	branch = main
-	update = none
-
-[submodule "TransparentPhone"]
-	path = _archive/_private/TransparentPhone
-	url = https://github.com/marius-patrik/TransparentPhone.git
-	branch = main
-	update = none
-
-[submodule "Transpiler"]
-	path = _archive/_private/Transpiler
-	url = https://github.com/marius-patrik/Transpiler.git
-	branch = main
-	update = none
-
-[submodule "vsc-utils"]
-	path = _archive/_private/vsc-utils
-	url = https://github.com/marius-patrik/vsc-utils.git
-	branch = main
-	update = none
-
-[submodule "Wrkspace"]
-	path = _archive/_private/Wrkspace
-	url = https://github.com/marius-patrik/Wrkspace.git
-	branch = main
-	update = none
-
-[submodule "yacht"]
-	path = _archive/_private/yacht
-	url = https://github.com/marius-patrik/yacht.git
-	branch = main
-	update = none
-
-[submodule "data-agents-os"]
-	path = _data/_archive/_private/data-agents-os
-	url = https://github.com/marius-patrik/data-agents-os.git
-	branch = main
-	update = none
-
-[submodule "data-car"]
-	path = _data/_private/data-car
-	url = https://github.com/marius-patrik/data-car.git
-	branch = main
-
-[submodule "data-claude"]
-	path = _data/_private/data-claude
-	url = https://github.com/marius-patrik/data-claude.git
-	branch = main
-
-[submodule "data-codex"]
-	path = _data/_private/data-codex
-	url = https://github.com/marius-patrik/data-codex.git
-	branch = main
-
-[submodule "data-cursor"]
-	path = _data/_private/data-cursor
-	url = https://github.com/marius-patrik/data-cursor.git
-	branch = main
-
-[submodule "data-gemini"]
-	path = _data/_private/data-gemini
-	url = https://github.com/marius-patrik/data-gemini.git
-	branch = main
-
-[submodule "data-grok"]
-	path = _data/_private/data-grok
-	url = https://github.com/marius-patrik/data-grok.git
-	branch = main
-
-[submodule "data-kimi"]
-	path = _data/_private/data-kimi
-	url = https://github.com/marius-patrik/data-kimi.git
-	branch = main
-
-[submodule "data-school"]
-	path = _data/_private/data-school
-	url = https://github.com/marius-patrik/data-school.git
-	branch = main
-
-[submodule "data-tax"]
-	path = _data/_private/data-tax
-	url = https://github.com/marius-patrik/data-tax.git
-	branch = main
-
-[submodule "template-agent-mcp"]
-	path = _templates/_archive/_private/template-agent-mcp
-	url = https://github.com/marius-patrik/template-agent-mcp.git
-	branch = main
-	update = none
-
-[submodule "template-agent-monorepo"]
-	path = _templates/_archive/_private/template-agent-monorepo
-	url = https://github.com/marius-patrik/template-agent-monorepo.git
-	branch = main
-	update = none
-
-[submodule "template-agent-plugin"]
-	path = _templates/_archive/_private/template-agent-plugin
-	url = https://github.com/marius-patrik/template-agent-plugin.git
-	branch = main
-	update = none
-
-[submodule "template-go-api"]
-	path = _templates/_archive/_private/template-go-api
-	url = https://github.com/marius-patrik/template-go-api.git
-	branch = main
-	update = none
-
-[submodule "template-go-cli"]
-	path = _templates/_archive/_private/template-go-cli
-	url = https://github.com/marius-patrik/template-go-cli.git
-	branch = main
-	update = none
-
-[submodule "template-go-lib"]
-	path = _templates/_archive/_private/template-go-lib
-	url = https://github.com/marius-patrik/template-go-lib.git
-	branch = main
-	update = none
-
-[submodule "template-go-tui"]
-	path = _templates/_archive/_private/template-go-tui
-	url = https://github.com/marius-patrik/template-go-tui.git
-	branch = main
-	update = none
-
-[submodule "template-native"]
-	path = _templates/_archive/_private/template-native
-	url = https://github.com/marius-patrik/template-native.git
-	branch = main
-	update = none
-
-[submodule "template-py-api"]
-	path = _templates/_archive/_private/template-py-api
-	url = https://github.com/marius-patrik/template-py-api.git
-	branch = main
-	update = none
-
-[submodule "template-py-cli"]
-	path = _templates/_archive/_private/template-py-cli
-	url = https://github.com/marius-patrik/template-py-cli.git
-	branch = main
-	update = none
-
-[submodule "template-py-lib"]
-	path = _templates/_archive/_private/template-py-lib
-	url = https://github.com/marius-patrik/template-py-lib.git
-	branch = main
-	update = none
-
-[submodule "template-py-ml"]
-	path = _templates/_archive/_private/template-py-ml
-	url = https://github.com/marius-patrik/template-py-ml.git
-	branch = main
-	update = none
-
-[submodule "template-ts-cli"]
-	path = _templates/_archive/_private/template-ts-cli
-	url = https://github.com/marius-patrik/template-ts-cli.git
-	branch = main
-	update = none
-
-[submodule "template-ts-lib"]
-	path = _templates/_archive/_private/template-ts-lib
-	url = https://github.com/marius-patrik/template-ts-lib.git
-	branch = main
-	update = none
-
-[submodule "template-ts-monorepo"]
-	path = _templates/_archive/_private/template-ts-monorepo
-	url = https://github.com/marius-patrik/template-ts-monorepo.git
-	branch = main
-	update = none
-
-[submodule "template-ts-tui"]
-	path = _templates/_archive/_private/template-ts-tui
-	url = https://github.com/marius-patrik/template-ts-tui.git
-	branch = main
-	update = none
-
-[submodule "template-web-app"]
-	path = _templates/_archive/_private/template-web-app
-	url = https://github.com/marius-patrik/template-web-app.git
-	branch = main
-	update = none
-
-[submodule "data-agents"]
+[submodule "private-agents"]
 	path = .agents
-	url = https://github.com/marius-patrik/data-agents.git
+	url = https://github.com/marius-patrik/private-agents.git
 	branch = main
 
 [submodule "BoardGamesWithQuests"]
-	path = BoardGamesWithQuests
+	path = archive/BoardGamesWithQuests
 	url = https://github.com/marius-patrik/BoardGamesWithQuests.git
 	branch = develop
+	update = none
+
+[submodule "DarkFactory-paper"]
+	path = archive/DarkFactory-paper
+	url = https://github.com/marius-patrik/DarkFactory-paper.git
+	branch = main
+	update = none
+
+[submodule "dsh"]
+	path = archive/dsh
+	url = https://github.com/marius-patrik/dsh.git
+	branch = main
+	update = none
+
+[submodule "mcplex"]
+	path = archive/mcplex
+	url = https://github.com/marius-patrik/mcplex.git
+	branch = main
+	update = none
+
+[submodule "MMO"]
+	path = archive/MMO
+	url = https://github.com/marius-patrik/MMO.git
+	branch = main
+	update = none
 
 [submodule "DarkFactory"]
 	path = DarkFactory
 	url = https://github.com/marius-patrik/DarkFactory.git
 	branch = main
 
-[submodule "DarkFactory-core"]
-	path = DarkFactory-core
-	url = https://github.com/marius-patrik/DarkFactory-core.git
+[submodule "agent-brain"]
+	path = private/agent-brain
+	url = https://github.com/marius-patrik/agent-brain.git
 	branch = main
 
-[submodule "DarkFactory-paper"]
-	path = DarkFactory-paper
-	url = https://github.com/marius-patrik/DarkFactory-paper.git
+[submodule "ams-old"]
+	path = private/ams-old
+	url = https://github.com/marius-patrik/ams-old.git
 	branch = main
 
-[submodule "DarkFactory-template"]
-	path = DarkFactory-template
-	url = https://github.com/marius-patrik/DarkFactory-template.git
+[submodule "Andromeda-OLD"]
+	path = private/Andromeda-OLD
+	url = https://github.com/marius-patrik/Andromeda-OLD.git
 	branch = main
 
-[submodule "mcplex"]
-	path = mcplex
-	url = https://github.com/marius-patrik/mcplex.git
+[submodule "andromeda-old-2"]
+	path = private/andromeda-old-2
+	url = https://github.com/marius-patrik/andromeda-old-2.git
 	branch = main
 
-[submodule "MMO"]
-	path = MMO
-	url = https://github.com/marius-patrik/MMO.git
+[submodule "Citizen"]
+	path = private/Citizen
+	url = https://github.com/marius-patrik/Citizen.git
+	branch = main
+
+[submodule "Cognition"]
+	path = private/Cognition
+	url = https://github.com/marius-patrik/Cognition.git
+	branch = main
+
+[submodule "Fabrica"]
+	path = private/Fabrica
+	url = https://github.com/marius-patrik/Fabrica.git
+	branch = dev
+
+[submodule "genesis-old"]
+	path = private/genesis-old
+	url = https://github.com/marius-patrik/genesis-old.git
+	branch = main
+
+[submodule "life-support"]
+	path = private/life-support
+	url = https://github.com/marius-patrik/life-support.git
+	branch = main
+
+[submodule "LifeQuest"]
+	path = private/LifeQuest
+	url = https://github.com/marius-patrik/LifeQuest.git
+	branch = main
+
+[submodule "livequest"]
+	path = private/livequest
+	url = https://github.com/marius-patrik/livequest.git
+	branch = main
+
+[submodule "MediaStream"]
+	path = private/MediaStream
+	url = https://github.com/marius-patrik/MediaStream.git
+	branch = main
+
+[submodule "messenger"]
+	path = private/messenger
+	url = https://github.com/marius-patrik/messenger.git
+	branch = main
+
+[submodule "MoneyMaker"]
+	path = private/MoneyMaker
+	url = https://github.com/marius-patrik/MoneyMaker.git
+	branch = main
+
+[submodule "mssgs"]
+	path = private/mssgs
+	url = https://github.com/marius-patrik/mssgs.git
+	branch = main
+
+[submodule "OASIS"]
+	path = private/OASIS
+	url = https://github.com/marius-patrik/OASIS.git
+	branch = main
+
+[submodule "Omnis"]
+	path = private/Omnis
+	url = https://github.com/marius-patrik/Omnis.git
+	branch = main
+
+[submodule "paes"]
+	path = private/paes
+	url = https://github.com/marius-patrik/paes.git
+	branch = main
+
+[submodule "paes-old"]
+	path = private/paes-old
+	url = https://github.com/marius-patrik/paes-old.git
+	branch = main
+
+[submodule "PersonalCode"]
+	path = private/PersonalCode
+	url = https://github.com/marius-patrik/PersonalCode.git
+	branch = dev
+
+[submodule "private-agent"]
+	path = private/private-agent
+	url = https://github.com/marius-patrik/private-agent.git
+	branch = main
+
+[submodule "private-agents-os"]
+	path = private/private-agents-os
+	url = https://github.com/marius-patrik/private-agents-os.git
+	branch = main
+
+[submodule "private-claude"]
+	path = private/private-claude
+	url = https://github.com/marius-patrik/private-claude.git
+	branch = main
+
+[submodule "private-codex"]
+	path = private/private-codex
+	url = https://github.com/marius-patrik/private-codex.git
+	branch = main
+
+[submodule "private-cursor"]
+	path = private/private-cursor
+	url = https://github.com/marius-patrik/private-cursor.git
+	branch = main
+
+[submodule "private-gemini"]
+	path = private/private-gemini
+	url = https://github.com/marius-patrik/private-gemini.git
+	branch = main
+
+[submodule "private-grok"]
+	path = private/private-grok
+	url = https://github.com/marius-patrik/private-grok.git
+	branch = main
+
+[submodule "private-kimi"]
+	path = private/private-kimi
+	url = https://github.com/marius-patrik/private-kimi.git
+	branch = main
+
+[submodule "rommie-old"]
+	path = private/rommie-old
+	url = https://github.com/marius-patrik/rommie-old.git
+	branch = main
+
+[submodule "singularity"]
+	path = private/singularity
+	url = https://github.com/marius-patrik/singularity.git
+	branch = main
+
+[submodule "SkyAgent"]
+	path = private/SkyAgent
+	url = https://github.com/marius-patrik/SkyAgent.git
+	branch = main
+
+[submodule "StatusLine"]
+	path = private/StatusLine
+	url = https://github.com/marius-patrik/StatusLine.git
+	branch = master
+
+[submodule "sys"]
+	path = private/sys
+	url = https://github.com/marius-patrik/sys.git
+	branch = main
+
+[submodule "TransparentPhone"]
+	path = private/TransparentPhone
+	url = https://github.com/marius-patrik/TransparentPhone.git
+	branch = main
+
+[submodule "Transpiler"]
+	path = private/Transpiler
+	url = https://github.com/marius-patrik/Transpiler.git
+	branch = main
+
+[submodule "vsc-utils"]
+	path = private/vsc-utils
+	url = https://github.com/marius-patrik/vsc-utils.git
+	branch = main
+
+[submodule "Wrkspace"]
+	path = private/Wrkspace
+	url = https://github.com/marius-patrik/Wrkspace.git
+	branch = main
+
+[submodule "yacht"]
+	path = private/yacht
+	url = https://github.com/marius-patrik/yacht.git
+	branch = main
+
+[submodule "singularity-ade"]
+	path = singularity-ade
+	url = https://github.com/marius-patrik/singularity-ade.git
+	branch = main
+
+[submodule "super-studio"]
+	path = super-studio
+	url = https://github.com/marius-patrik/super-studio.git
+	branch = main
+
+[submodule "template-agent-mcp"]
+	path = templates/template-agent-mcp
+	url = https://github.com/marius-patrik/template-agent-mcp.git
+	branch = main
+
+[submodule "template-agent-monorepo"]
+	path = templates/template-agent-monorepo
+	url = https://github.com/marius-patrik/template-agent-monorepo.git
+	branch = main
+
+[submodule "template-agent-plugin"]
+	path = templates/template-agent-plugin
+	url = https://github.com/marius-patrik/template-agent-plugin.git
+	branch = main
+
+[submodule "template-go-api"]
+	path = templates/template-go-api
+	url = https://github.com/marius-patrik/template-go-api.git
+	branch = main
+
+[submodule "template-go-cli"]
+	path = templates/template-go-cli
+	url = https://github.com/marius-patrik/template-go-cli.git
+	branch = main
+
+[submodule "template-go-lib"]
+	path = templates/template-go-lib
+	url = https://github.com/marius-patrik/template-go-lib.git
+	branch = main
+
+[submodule "template-go-tui"]
+	path = templates/template-go-tui
+	url = https://github.com/marius-patrik/template-go-tui.git
+	branch = main
+
+[submodule "template-native"]
+	path = templates/template-native
+	url = https://github.com/marius-patrik/template-native.git
+	branch = main
+
+[submodule "template-py-api"]
+	path = templates/template-py-api
+	url = https://github.com/marius-patrik/template-py-api.git
+	branch = main
+
+[submodule "template-py-cli"]
+	path = templates/template-py-cli
+	url = https://github.com/marius-patrik/template-py-cli.git
+	branch = main
+
+[submodule "template-py-lib"]
+	path = templates/template-py-lib
+	url = https://github.com/marius-patrik/template-py-lib.git
+	branch = main
+
+[submodule "template-py-ml"]
+	path = templates/template-py-ml
+	url = https://github.com/marius-patrik/template-py-ml.git
+	branch = main
+
+[submodule "template-repo"]
+	path = templates/template-repo
+	url = https://github.com/marius-patrik/template-repo.git
+	branch = main
+
+[submodule "template-ts-cli"]
+	path = templates/template-ts-cli
+	url = https://github.com/marius-patrik/template-ts-cli.git
+	branch = main
+
+[submodule "template-ts-lib"]
+	path = templates/template-ts-lib
+	url = https://github.com/marius-patrik/template-ts-lib.git
+	branch = main
+
+[submodule "template-ts-monorepo"]
+	path = templates/template-ts-monorepo
+	url = https://github.com/marius-patrik/template-ts-monorepo.git
+	branch = main
+
+[submodule "template-ts-tui"]
+	path = templates/template-ts-tui
+	url = https://github.com/marius-patrik/template-ts-tui.git
+	branch = main
+
+[submodule "template-web-app"]
+	path = templates/template-web-app
+	url = https://github.com/marius-patrik/template-web-app.git
+	branch = main
+
+[submodule "templates-super"]
+	path = templates/templates-super
+	url = https://github.com/marius-patrik/templates-super.git
 	branch = main
 
 [submodule "Wrkbench"]

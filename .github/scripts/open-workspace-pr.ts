@@ -98,8 +98,8 @@ function bodyFor(commits: string[]): string {
 
   lines.push("## Commits", "", ...commits.map((line) => `- ${line}`), "");
   lines.push(
-    "Layout rule: archived repositories live under `_archive/`, active and private under",
-    "`_private/`, active and public at the repository root.",
+    "Layout rule: archived repositories live under `archive/`, active and private under",
+    "`private/`, active and public at the repository root; templates under `templates/`.",
     ""
   );
   if (SYNC_ISSUE) {

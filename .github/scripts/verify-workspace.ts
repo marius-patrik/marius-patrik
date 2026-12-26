@@ -49,7 +49,7 @@ async function main(): Promise<void> {
 
   // Every discrepancy is reported with the expected value. A validator that only
   // says "mismatch" makes the reader derive the fix; one that says
-  // "expected _private/Study" does not.
+  // "expected private/Study" does not.
   for (const change of structural) {
     switch (change.kind) {
       case "missing-submodule":

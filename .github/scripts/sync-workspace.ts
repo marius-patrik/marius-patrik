@@ -166,7 +166,7 @@ function assertUmbrellaNotClassified(desired: DesiredState): void {
 
 // Rewrites .gitmodules and .gitignore from the GitHub list, then relocates
 // gitlinks whose path changed. A move is force-remove of the old path plus a
-// write of the new one, so relocating `Study` to `_private/Study` needs neither a
+// write of the new one, so relocating `Study` to `private/Study` needs neither a
 // checkout nor a clone.
 async function applyLayout(options: { structural: StructuralChange[]; tracked: Repo[] }): Promise<{ changed: boolean; summary: string }> {
   const { structural, tracked } = options;
@@ -175,7 +175,7 @@ async function applyLayout(options: { structural: StructuralChange[]; tracked: R
   const existing = readGitlinks();
 
   // Carry pins by declared repository name; .agents deliberately does not have
-  // the same basename as its source repository data-agents.
+  // the same basename as its source repository private-agents.
   const shaByName = new Map<string, string>();
   for (const [name, declaration] of readGitmodules()) {
     const sha = declaration.path ? existing.get(declaration.path) : undefined;

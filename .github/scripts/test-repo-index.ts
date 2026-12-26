@@ -43,26 +43,26 @@ const CASES: {
     gitmodules: { beta: { path: "beta", url: `https://github.com/${OWNER}/beta.git`, branch: "main" } },
     links: { beta: "2".repeat(40) },
     expect: [
-      { kind: "missing-submodule", path: "_private/beta" },
+      { kind: "missing-submodule", path: "private/beta" },
       { kind: "unbacked-submodule", path: "beta" },
       { kind: "unbacked-gitlink", path: "beta" }
     ]
   },
   {
-    name: "archived private repository belongs under _archive/_private/ with update = none",
+    name: "archived private repository belongs under archive/private/ with update = none",
     repos: [{ name: "gamma", archived: true, private: true, default_branch: "main" }],
     gitmodules: {
-      gamma: { path: "_archive/_private/gamma", url: `https://github.com/${OWNER}/gamma.git`, branch: "main", update: "none" }
+      gamma: { path: "archive/private/gamma", url: `https://github.com/${OWNER}/gamma.git`, branch: "main", update: "none" }
     },
-    links: { "_archive/_private/gamma": "3".repeat(40) },
+    links: { "archive/private/gamma": "3".repeat(40) },
     expect: []
   },
   {
     name: "archived repository missing update = none is reported",
     repos: [{ name: "delta", archived: true, private: false, default_branch: "main" }],
-    gitmodules: { delta: { path: "_archive/delta", url: `https://github.com/${OWNER}/delta.git`, branch: "main" } },
-    links: { "_archive/delta": "4".repeat(40) },
-    expect: [{ kind: "wrong-update-mode", path: "_archive/delta" }]
+    gitmodules: { delta: { path: "archive/delta", url: `https://github.com/${OWNER}/delta.git`, branch: "main" } },
+    links: { "archive/delta": "4".repeat(40) },
+    expect: [{ kind: "wrong-update-mode", path: "archive/delta" }]
   },
   {
     name: "stale branch is reported against the remote default branch",
@@ -74,12 +74,19 @@ const CASES: {
   {
     name: "a path the list does not account for leaves an unbacked gitlink",
     repos: [],
-    gitmodules: { zeta: { path: "_archive/zeta", url: `https://github.com/${OWNER}/zeta.git`, branch: "main" } },
-    links: { "_archive/zeta": "6".repeat(40) },
+    gitmodules: { zeta: { path: "archive/zeta", url: `https://github.com/${OWNER}/zeta.git`, branch: "main" } },
+    links: { "archive/zeta": "6".repeat(40) },
     expect: [
-      { kind: "unbacked-submodule", path: "_archive/zeta" },
-      { kind: "unbacked-gitlink", path: "_archive/zeta" }
+      { kind: "unbacked-submodule", path: "archive/zeta" },
+      { kind: "unbacked-gitlink", path: "archive/zeta" }
     ]
+  },
+  {
+    name: "empty repository defers its gitlink without a discrepancy",
+    repos: [{ name: "theta", archived: false, private: false, default_branch: "main", size: 0 }],
+    gitmodules: { theta: { path: "theta", url: `https://github.com/${OWNER}/theta.git`, branch: "main" } },
+    links: {},
+    expect: []
   },
   {
     name: "a new repository with no submodule at all is reported",
@@ -104,119 +111,126 @@ const ROUTING_CASES: [string, string, boolean, boolean, string][] = [
     "project",
     false,
     true,
-    "_private/project"
+    "private/project"
   ],
   [
     "generic archived public",
     "project",
     true,
     false,
-    "_archive/project"
+    "archive/project"
   ],
   [
     "generic archived private",
     "project",
     true,
     true,
-    "_archive/_private/project"
+    "archive/private/project"
   ],
   [
-    "data active public",
-    "data-sample",
+    "private-* active public",
+    "private-sample",
     false,
     false,
-    "_data/data-sample"
+    "private-sample"
   ],
   [
-    "data active private",
-    "data-sample",
+    "private-* active private",
+    "private-sample",
     false,
     true,
-    "_data/_private/data-sample"
+    "private/private-sample"
   ],
   [
-    "data archived public",
-    "data-sample",
+    "private-* archived public",
+    "private-sample",
     true,
     false,
-    "_data/_archive/data-sample"
+    "archive/private-sample"
   ],
   [
-    "data archived private",
-    "data-sample",
+    "private-* archived private",
+    "private-sample",
     true,
     true,
-    "_data/_archive/_private/data-sample"
+    "archive/private/private-sample"
   ],
   [
     "template active public",
     "template-sample",
     false,
     false,
-    "_templates/template-sample"
+    "templates/template-sample"
   ],
   [
     "template active private",
     "template-sample",
     false,
     true,
-    "_templates/_private/template-sample"
+    "templates/private/template-sample"
   ],
   [
     "template archived public",
     "template-sample",
     true,
     false,
-    "_templates/_archive/template-sample"
+    "templates/archive/template-sample"
   ],
   [
     "template archived private",
     "template-sample",
     true,
     true,
-    "_templates/_archive/_private/template-sample"
+    "templates/archive/private/template-sample"
   ],
   [
     "agents active public",
     "agents-sample",
     false,
     false,
-    "_agents/agents-sample"
+    "agents/agents-sample"
   ],
   [
     "agents active private",
     "agents-sample",
     false,
     true,
-    "_agents/_private/agents-sample"
+    "agents/private/agents-sample"
   ],
   [
     "agents archived public",
     "agents-sample",
     true,
     false,
-    "_agents/_archive/agents-sample"
+    "agents/archive/agents-sample"
   ],
   [
     "agents archived private",
     "agents-sample",
     true,
     true,
-    "_agents/_archive/_private/agents-sample"
+    "agents/archive/private/agents-sample"
   ],
   [
-    "data-agents exception",
-    "data-agents",
+    "private-agents exception",
+    "private-agents",
     false,
     true,
     ".agents"
   ],
   [
-    "data-agents exception archived",
-    "data-agents",
+    "private-agents exception archived",
+    "private-agents",
     true,
     true,
     ".agents"
+  ],
+  [
+    "templates-super active public",
+    "templates-super",
+    false,
+    false,
+    "templates/templates-super"
   ]
 ];
 
@@ -441,6 +455,7 @@ interface TestRepo {
   archived: boolean;
   private: boolean;
   default_branch: string;
+  size?: number;
 }
 
 function runDiff(scriptPath: string, dir: string, owner: string, repos: TestRepo[]): unknown[] {
