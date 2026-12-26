@@ -16,7 +16,6 @@
 
 !.agents
 !DarkFactory
-!DarkFactory-template
 !Wrkbench
 !archive/
 !archive/BoardGamesWithQuests
@@ -78,6 +77,7 @@
 !templates/template-py-cli
 !templates/template-py-lib
 !templates/template-py-ml
+!templates/template-repo
 !templates/template-ts-cli
 !templates/template-ts-lib
 !templates/template-ts-monorepo
