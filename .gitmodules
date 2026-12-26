@@ -382,7 +382,7 @@
 	path = Wrkbench
 	url = https://github.com/marius-patrik/Wrkbench.git
 	branch = main
-[submodule "data-memory"]
-	path = _data/_private/data-memory
-	url = https://github.com/marius-patrik/data-memory.git
+[submodule "data-personal"]
+	path = _data/_private/data-personal
+	url = https://github.com/marius-patrik/data-personal.git
 	branch = main
