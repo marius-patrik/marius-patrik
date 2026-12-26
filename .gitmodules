@@ -206,11 +206,6 @@
 	branch = main
 	update = none
 
-[submodule "data-car"]
-	path = _data/_private/data-car
-	url = https://github.com/marius-patrik/data-car.git
-	branch = main
-
 [submodule "data-claude"]
 	path = _data/_private/data-claude
 	url = https://github.com/marius-patrik/data-claude.git
@@ -239,16 +234,6 @@
 [submodule "data-kimi"]
 	path = _data/_private/data-kimi
 	url = https://github.com/marius-patrik/data-kimi.git
-	branch = main
-
-[submodule "data-school"]
-	path = _data/_private/data-school
-	url = https://github.com/marius-patrik/data-school.git
-	branch = main
-
-[submodule "data-tax"]
-	path = _data/_private/data-tax
-	url = https://github.com/marius-patrik/data-tax.git
 	branch = main
 
 [submodule "template-agent-mcp"]
@@ -396,4 +381,8 @@
 [submodule "Wrkbench"]
 	path = Wrkbench
 	url = https://github.com/marius-patrik/Wrkbench.git
+	branch = main
+[submodule "data-memory"]
+	path = _data/_private/data-memory
+	url = https://github.com/marius-patrik/data-memory.git
 	branch = main
