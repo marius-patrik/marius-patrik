@@ -441,6 +441,7 @@ export interface DesiredEntry {
   branch: string;
   archived: boolean;
   private: boolean;
+  size: number;
 }
 
 export interface DesiredState {
@@ -467,7 +468,8 @@ export function desiredState(
       url: expectedCloneUrl(owner, repo.name),
       branch: repo.default_branch,
       archived: repo.archived,
-      private: repo.private
+      private: repo.private,
+      size: repo.size ?? 1
     });
   }
 
@@ -557,7 +559,12 @@ export function diffWorkspace(desired: DesiredState): WorkspaceDiff {
 
     const pin = gitlinks.get(repoPath);
     if (!pin) {
-      structural.push({ kind: "missing-gitlink", repo: want.name, path: repoPath, branch: want.branch });
+      // An empty repository (size 0) has no commit to pin. Its .gitmodules
+      // entry stands and the gitlink is deferred until it has a head; that
+      // is the designed state, not a discrepancy.
+      if (want.size > 0) {
+        structural.push({ kind: "missing-gitlink", repo: want.name, path: repoPath, branch: want.branch });
+      }
       continue;
     }
     pointerDrift.push({ kind: "pointer", repo: want.name, path: repoPath, current: pin, want });
