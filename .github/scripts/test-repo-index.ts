@@ -82,6 +82,13 @@ const CASES: {
     ]
   },
   {
+    name: "empty repository defers its gitlink without a discrepancy",
+    repos: [{ name: "theta", archived: false, private: false, default_branch: "main", size: 0 }],
+    gitmodules: { theta: { path: "theta", url: `https://github.com/${OWNER}/theta.git`, branch: "main" } },
+    links: {},
+    expect: []
+  },
+  {
     name: "a new repository with no submodule at all is reported",
     repos: [{ name: "eta", archived: false, private: false, default_branch: "main" }],
     gitmodules: {},
@@ -441,6 +448,7 @@ interface TestRepo {
   archived: boolean;
   private: boolean;
   default_branch: string;
+  size?: number;
 }
 
 function runDiff(scriptPath: string, dir: string, owner: string, repos: TestRepo[]): unknown[] {
