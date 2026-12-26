@@ -175,7 +175,7 @@ async function applyLayout(options: { structural: StructuralChange[]; tracked: R
   const existing = readGitlinks();
 
   // Carry pins by declared repository name; .agents deliberately does not have
-  // the same basename as its source repository data-agents.
+  // the same basename as its source repository private-agents.
   const shaByName = new Map<string, string>();
   for (const [name, declaration] of readGitmodules()) {
     const sha = declaration.path ? existing.get(declaration.path) : undefined;

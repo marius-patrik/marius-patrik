@@ -3,8 +3,8 @@
 // "where does this repository belong" can never be answered two different ways.
 //
 // The rule:
-//   data-agents         -> .agents (special root-level mount)
-//   data-*              -> _data/<lifecycle>
+//   private-agents         -> .agents (special root-level mount)
+//   private-*              -> _data/<lifecycle>
 //   template-*          -> _templates/<lifecycle>
 //   agents-*            -> _agents/<lifecycle>
 //   all others          -> <lifecycle>
@@ -35,9 +35,9 @@ export const REVIEW_LABEL = "needs-review";
 
 // A single layout function. Everything else derives from it.
 export function expectedPath(repo: Pick<Repo, "name" | "archived" | "private">): string {
-  if (repo.name === "data-agents") return ".agents";
+  if (repo.name === "private-agents") return ".agents";
 
-  const namespace = repo.name.startsWith("data-")
+  const namespace = repo.name.startsWith("private-")
     ? DATA_DIR
     : repo.name.startsWith("template-")
       ? TEMPLATES_DIR
@@ -144,9 +144,9 @@ export function writeGitmodules(owner: string, repos: Repo[]): void {
     "# list. Do not edit by hand; changes are overwritten by the next sync.",
     "# Lifecycle: active/public at category root; active/private under _private/;",
     "# archived/public under _archive/; archived/private under _archive/_private/.",
-    "# Categories: data-* -> _data/, template-* -> _templates/,",
+    "# Categories: private-* -> _data/, template-* -> _templates/,",
     "# agents-* -> _agents/, all others at the umbrella root.",
-    "# Special case: data-agents -> .agents at the umbrella root.",
+    "# Special case: private-agents -> .agents at the umbrella root.",
     "# Run node .github/scripts/sync-workspace.ts --dry-run to preview."
   ];
 
@@ -299,7 +299,7 @@ export function parseGitlinkLine(line: string): string | null {
 }
 
 // Resolve tracked names through .gitmodules, as the .agents gitlink's basename
-// differs from data-agents, and include unbacked gitlinks for completeness checks.
+// differs from private-agents, and include unbacked gitlinks for completeness checks.
 export function trackedRepositoryNames(): string[] {
   const modules = readGitmodules();
   const namesByPath = new Map(

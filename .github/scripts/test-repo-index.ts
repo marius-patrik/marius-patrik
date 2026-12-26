@@ -122,31 +122,31 @@ const ROUTING_CASES: [string, string, boolean, boolean, string][] = [
   ],
   [
     "data active public",
-    "data-sample",
+    "private-sample",
     false,
     false,
-    "_data/data-sample"
+    "_data/private-sample"
   ],
   [
     "data active private",
-    "data-sample",
+    "private-sample",
     false,
     true,
-    "_data/_private/data-sample"
+    "_data/_private/private-sample"
   ],
   [
     "data archived public",
-    "data-sample",
+    "private-sample",
     true,
     false,
-    "_data/_archive/data-sample"
+    "_data/_archive/private-sample"
   ],
   [
     "data archived private",
-    "data-sample",
+    "private-sample",
     true,
     true,
-    "_data/_archive/_private/data-sample"
+    "_data/_archive/_private/private-sample"
   ],
   [
     "template active public",
@@ -205,15 +205,15 @@ const ROUTING_CASES: [string, string, boolean, boolean, string][] = [
     "_agents/_archive/_private/agents-sample"
   ],
   [
-    "data-agents exception",
-    "data-agents",
+    "private-agents exception",
+    "private-agents",
     false,
     true,
     ".agents"
   ],
   [
-    "data-agents exception archived",
-    "data-agents",
+    "private-agents exception archived",
+    "private-agents",
     true,
     true,
     ".agents"

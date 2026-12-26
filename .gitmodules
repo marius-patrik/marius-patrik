@@ -6,11 +6,11 @@
 
 # archived/public under _archive/; archived/private under _archive/_private/.
 
-# Categories: data-* -> _data/, template-* -> _templates/,
+# Categories: private-* -> _data/, template-* -> _templates/,
 
 # agents-* -> _agents/, all others at the umbrella root.
 
-# Special case: data-agents -> .agents at the umbrella root.
+# Special case: private-agents -> .agents at the umbrella root.
 
 # Run node .github/scripts/sync-workspace.ts --dry-run to preview.
 
@@ -200,40 +200,40 @@
 	branch = main
 	update = none
 
-[submodule "data-agents-os"]
-	path = _data/_archive/_private/data-agents-os
-	url = https://github.com/marius-patrik/data-agents-os.git
+[submodule "private-agents-os"]
+	path = _data/_archive/_private/private-agents-os
+	url = https://github.com/marius-patrik/private-agents-os.git
 	branch = main
 	update = none
 
-[submodule "data-claude"]
-	path = _data/_private/data-claude
-	url = https://github.com/marius-patrik/data-claude.git
+[submodule "private-claude"]
+	path = _data/_private/private-claude
+	url = https://github.com/marius-patrik/private-claude.git
 	branch = main
 
-[submodule "data-codex"]
-	path = _data/_private/data-codex
-	url = https://github.com/marius-patrik/data-codex.git
+[submodule "private-codex"]
+	path = _data/_private/private-codex
+	url = https://github.com/marius-patrik/private-codex.git
 	branch = main
 
-[submodule "data-cursor"]
-	path = _data/_private/data-cursor
-	url = https://github.com/marius-patrik/data-cursor.git
+[submodule "private-cursor"]
+	path = _data/_private/private-cursor
+	url = https://github.com/marius-patrik/private-cursor.git
 	branch = main
 
-[submodule "data-gemini"]
-	path = _data/_private/data-gemini
-	url = https://github.com/marius-patrik/data-gemini.git
+[submodule "private-gemini"]
+	path = _data/_private/private-gemini
+	url = https://github.com/marius-patrik/private-gemini.git
 	branch = main
 
-[submodule "data-grok"]
-	path = _data/_private/data-grok
-	url = https://github.com/marius-patrik/data-grok.git
+[submodule "private-grok"]
+	path = _data/_private/private-grok
+	url = https://github.com/marius-patrik/private-grok.git
 	branch = main
 
-[submodule "data-kimi"]
-	path = _data/_private/data-kimi
-	url = https://github.com/marius-patrik/data-kimi.git
+[submodule "private-kimi"]
+	path = _data/_private/private-kimi
+	url = https://github.com/marius-patrik/private-kimi.git
 	branch = main
 
 [submodule "template-agent-mcp"]
@@ -338,9 +338,9 @@
 	branch = main
 	update = none
 
-[submodule "data-agents"]
+[submodule "private-agents"]
 	path = .agents
-	url = https://github.com/marius-patrik/data-agents.git
+	url = https://github.com/marius-patrik/private-agents.git
 	branch = main
 
 [submodule "BoardGamesWithQuests"]
@@ -382,7 +382,7 @@
 	path = Wrkbench
 	url = https://github.com/marius-patrik/Wrkbench.git
 	branch = main
-[submodule "data-personal"]
-	path = _data/_private/data-personal
-	url = https://github.com/marius-patrik/data-personal.git
+[submodule "private-agent"]
+	path = _data/_private/private-agent
+	url = https://github.com/marius-patrik/private-agent.git
 	branch = main
