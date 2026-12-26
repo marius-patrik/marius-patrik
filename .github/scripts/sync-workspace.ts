@@ -166,7 +166,7 @@ function assertUmbrellaNotClassified(desired: DesiredState): void {
 
 // Rewrites .gitmodules and .gitignore from the GitHub list, then relocates
 // gitlinks whose path changed. A move is force-remove of the old path plus a
-// write of the new one, so relocating `Study` to `_private/Study` needs neither a
+// write of the new one, so relocating `Study` to `private/Study` needs neither a
 // checkout nor a clone.
 async function applyLayout(options: { structural: StructuralChange[]; tracked: Repo[] }): Promise<{ changed: boolean; summary: string }> {
   const { structural, tracked } = options;
