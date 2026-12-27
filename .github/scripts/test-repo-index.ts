@@ -160,28 +160,28 @@ const ROUTING_CASES: [string, string, boolean, boolean, string][] = [
     "template-sample",
     false,
     false,
-    "templates/template-sample"
+    "template-sample"
   ],
   [
     "template active private",
     "template-sample",
     false,
     true,
-    "templates/private/template-sample"
+    "private/template-sample"
   ],
   [
     "template archived public",
     "template-sample",
     true,
     false,
-    "templates/archive/template-sample"
+    "archive/template-sample"
   ],
   [
     "template archived private",
     "template-sample",
     true,
     true,
-    "templates/archive/private/template-sample"
+    "archive/private/template-sample"
   ],
   [
     "agents active public",
@@ -212,25 +212,25 @@ const ROUTING_CASES: [string, string, boolean, boolean, string][] = [
     "agents/archive/private/agents-sample"
   ],
   [
-    "private-agents exception",
+    "private-agents active private",
     "private-agents",
     false,
     true,
-    ".agents"
+    "private/private-agents"
   ],
   [
-    "private-agents exception archived",
+    "private-agents archived private",
     "private-agents",
     true,
     true,
-    ".agents"
+    "archive/private/private-agents"
   ],
   [
     "templates-super active public",
     "templates-super",
     false,
     false,
-    "templates/templates-super"
+    "templates-super"
   ]
 ];
 

@@ -6,18 +6,13 @@
 
 # archived/public under archive/; archived/private under archive/private/.
 
-# Categories: template-*/templates-super -> templates/,
+# Categories: agents-* -> agents/, all others (incl. private-* and
 
-# agents-* -> agents/, all others (incl. private-*) at the umbrella root.
+# template-*) at the umbrella root.
 
-# Special case: private-agents -> .agents at the umbrella root.
 
 # Run node .github/scripts/sync-workspace.ts --dry-run to preview.
 
-[submodule "private-agents"]
-	path = .agents
-	url = https://github.com/marius-patrik/private-agents.git
-	branch = main
 
 [submodule "BoardGamesWithQuests"]
 	path = archive/BoardGamesWithQuests
@@ -101,12 +96,17 @@
 	url = https://github.com/marius-patrik/museic.git
 	branch = main
 
+[submodule "private-agents"]
+	path = private/private-agents
+	url = https://github.com/marius-patrik/private-agents.git
+	branch = main
+
 [submodule "private-archive"]
 	path = private/private-archive
 	url = https://github.com/marius-patrik/private-archive.git
 	branch = archive/Wrkbench/agent/wrkbench-native-client-architecture
 
 [submodule "template-repo"]
-	path = templates/template-repo
+	path = template-repo
 	url = https://github.com/marius-patrik/template-repo.git
 	branch = main
