@@ -72,6 +72,12 @@
 	branch = main
 	update = none
 
+[submodule "template-repo"]
+	path = archive/template-repo
+	url = https://github.com/marius-patrik/template-repo.git
+	branch = main
+	update = none
+
 [submodule "TransparentPhone"]
 	path = archive/TransparentPhone
 	url = https://github.com/marius-patrik/TransparentPhone.git
@@ -108,8 +114,3 @@
 	path = private/private-archive
 	url = https://github.com/marius-patrik/private-archive.git
 	branch = Wrkbench/agent/wrkbench-native-client-architecture
-
-[submodule "template-repo"]
-	path = template-repo
-	url = https://github.com/marius-patrik/template-repo.git
-	branch = main
