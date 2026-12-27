@@ -174,8 +174,8 @@ async function applyLayout(options: { structural: StructuralChange[]; tracked: R
 
   const existing = readGitlinks();
 
-  // Carry pins by declared repository name; .agents deliberately does not have
-  // the same basename as its source repository private-agents.
+  // Carry pins by declared repository name, so a relocated repository keeps
+  // its pin at the new path.
   const shaByName = new Map<string, string>();
   for (const [name, declaration] of readGitmodules()) {
     const sha = declaration.path ? existing.get(declaration.path) : undefined;
