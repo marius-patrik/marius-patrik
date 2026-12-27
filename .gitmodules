@@ -43,15 +43,62 @@
 	branch = main
 	update = none
 
+[submodule "MediaStream"]
+	path = archive/MediaStream
+	url = https://github.com/marius-patrik/MediaStream.git
+	branch = main
+	update = none
+
 [submodule "MMO"]
 	path = archive/MMO
 	url = https://github.com/marius-patrik/MMO.git
 	branch = main
 	update = none
 
+[submodule "MoneyMaker"]
+	path = archive/MoneyMaker
+	url = https://github.com/marius-patrik/MoneyMaker.git
+	branch = main
+	update = none
+
+[submodule "mssgs"]
+	path = archive/mssgs
+	url = https://github.com/marius-patrik/mssgs.git
+	branch = main
+	update = none
+
+[submodule "PersonalCode"]
+	path = archive/PersonalCode
+	url = https://github.com/marius-patrik/PersonalCode.git
+	branch = dev
+	update = none
+
+[submodule "SkyAgent"]
+	path = archive/SkyAgent
+	url = https://github.com/marius-patrik/SkyAgent.git
+	branch = main
+	update = none
+
+[submodule "TransparentPhone"]
+	path = archive/TransparentPhone
+	url = https://github.com/marius-patrik/TransparentPhone.git
+	branch = main
+	update = none
+
+[submodule "vsc-utils"]
+	path = archive/vsc-utils
+	url = https://github.com/marius-patrik/vsc-utils.git
+	branch = main
+	update = none
+
 [submodule "DarkFactory"]
 	path = DarkFactory
 	url = https://github.com/marius-patrik/DarkFactory.git
+	branch = main
+
+[submodule "museic"]
+	path = museic
+	url = https://github.com/marius-patrik/museic.git
 	branch = main
 
 [submodule "agent-brain"]
@@ -109,24 +156,9 @@
 	url = https://github.com/marius-patrik/livequest.git
 	branch = main
 
-[submodule "MediaStream"]
-	path = private/MediaStream
-	url = https://github.com/marius-patrik/MediaStream.git
-	branch = main
-
 [submodule "messenger"]
 	path = private/messenger
 	url = https://github.com/marius-patrik/messenger.git
-	branch = main
-
-[submodule "MoneyMaker"]
-	path = private/MoneyMaker
-	url = https://github.com/marius-patrik/MoneyMaker.git
-	branch = main
-
-[submodule "mssgs"]
-	path = private/mssgs
-	url = https://github.com/marius-patrik/mssgs.git
 	branch = main
 
 [submodule "OASIS"]
@@ -149,50 +181,10 @@
 	url = https://github.com/marius-patrik/paes-old.git
 	branch = main
 
-[submodule "PersonalCode"]
-	path = private/PersonalCode
-	url = https://github.com/marius-patrik/PersonalCode.git
-	branch = dev
-
-[submodule "private-agent"]
-	path = private/private-agent
-	url = https://github.com/marius-patrik/private-agent.git
-	branch = main
-
-[submodule "private-agents-os"]
-	path = private/private-agents-os
-	url = https://github.com/marius-patrik/private-agents-os.git
-	branch = main
-
-[submodule "private-claude"]
-	path = private/private-claude
-	url = https://github.com/marius-patrik/private-claude.git
-	branch = main
-
-[submodule "private-codex"]
-	path = private/private-codex
-	url = https://github.com/marius-patrik/private-codex.git
-	branch = main
-
-[submodule "private-cursor"]
-	path = private/private-cursor
-	url = https://github.com/marius-patrik/private-cursor.git
-	branch = main
-
-[submodule "private-gemini"]
-	path = private/private-gemini
-	url = https://github.com/marius-patrik/private-gemini.git
-	branch = main
-
-[submodule "private-grok"]
-	path = private/private-grok
-	url = https://github.com/marius-patrik/private-grok.git
-	branch = main
-
-[submodule "private-kimi"]
-	path = private/private-kimi
-	url = https://github.com/marius-patrik/private-kimi.git
-	branch = main
+[submodule "private-archive"]
+	path = private/private-archive
+	url = https://github.com/marius-patrik/private-archive.git
+	branch = archive/Wrkbench/agent/wrkbench-native-client-architecture
 
 [submodule "rommie-old"]
 	path = private/rommie-old
@@ -202,11 +194,6 @@
 [submodule "singularity"]
 	path = private/singularity
 	url = https://github.com/marius-patrik/singularity.git
-	branch = main
-
-[submodule "SkyAgent"]
-	path = private/SkyAgent
-	url = https://github.com/marius-patrik/SkyAgent.git
 	branch = main
 
 [submodule "StatusLine"]
@@ -219,19 +206,9 @@
 	url = https://github.com/marius-patrik/sys.git
 	branch = main
 
-[submodule "TransparentPhone"]
-	path = private/TransparentPhone
-	url = https://github.com/marius-patrik/TransparentPhone.git
-	branch = main
-
 [submodule "Transpiler"]
 	path = private/Transpiler
 	url = https://github.com/marius-patrik/Transpiler.git
-	branch = main
-
-[submodule "vsc-utils"]
-	path = private/vsc-utils
-	url = https://github.com/marius-patrik/vsc-utils.git
 	branch = main
 
 [submodule "Wrkspace"]
@@ -254,99 +231,9 @@
 	url = https://github.com/marius-patrik/super-studio.git
 	branch = main
 
-[submodule "template-agent-mcp"]
-	path = templates/template-agent-mcp
-	url = https://github.com/marius-patrik/template-agent-mcp.git
-	branch = main
-
-[submodule "template-agent-monorepo"]
-	path = templates/template-agent-monorepo
-	url = https://github.com/marius-patrik/template-agent-monorepo.git
-	branch = main
-
-[submodule "template-agent-plugin"]
-	path = templates/template-agent-plugin
-	url = https://github.com/marius-patrik/template-agent-plugin.git
-	branch = main
-
-[submodule "template-go-api"]
-	path = templates/template-go-api
-	url = https://github.com/marius-patrik/template-go-api.git
-	branch = main
-
-[submodule "template-go-cli"]
-	path = templates/template-go-cli
-	url = https://github.com/marius-patrik/template-go-cli.git
-	branch = main
-
-[submodule "template-go-lib"]
-	path = templates/template-go-lib
-	url = https://github.com/marius-patrik/template-go-lib.git
-	branch = main
-
-[submodule "template-go-tui"]
-	path = templates/template-go-tui
-	url = https://github.com/marius-patrik/template-go-tui.git
-	branch = main
-
-[submodule "template-native"]
-	path = templates/template-native
-	url = https://github.com/marius-patrik/template-native.git
-	branch = main
-
-[submodule "template-py-api"]
-	path = templates/template-py-api
-	url = https://github.com/marius-patrik/template-py-api.git
-	branch = main
-
-[submodule "template-py-cli"]
-	path = templates/template-py-cli
-	url = https://github.com/marius-patrik/template-py-cli.git
-	branch = main
-
-[submodule "template-py-lib"]
-	path = templates/template-py-lib
-	url = https://github.com/marius-patrik/template-py-lib.git
-	branch = main
-
-[submodule "template-py-ml"]
-	path = templates/template-py-ml
-	url = https://github.com/marius-patrik/template-py-ml.git
-	branch = main
-
 [submodule "template-repo"]
 	path = templates/template-repo
 	url = https://github.com/marius-patrik/template-repo.git
-	branch = main
-
-[submodule "template-ts-cli"]
-	path = templates/template-ts-cli
-	url = https://github.com/marius-patrik/template-ts-cli.git
-	branch = main
-
-[submodule "template-ts-lib"]
-	path = templates/template-ts-lib
-	url = https://github.com/marius-patrik/template-ts-lib.git
-	branch = main
-
-[submodule "template-ts-monorepo"]
-	path = templates/template-ts-monorepo
-	url = https://github.com/marius-patrik/template-ts-monorepo.git
-	branch = main
-
-[submodule "template-ts-tui"]
-	path = templates/template-ts-tui
-	url = https://github.com/marius-patrik/template-ts-tui.git
-	branch = main
-
-[submodule "template-web-app"]
-	path = templates/template-web-app
-	url = https://github.com/marius-patrik/template-web-app.git
-	branch = main
-
-[submodule "templates-super"]
-	path = templates/templates-super
-	url = https://github.com/marius-patrik/templates-super.git
 	branch = main
 
 [submodule "Wrkbench"]
