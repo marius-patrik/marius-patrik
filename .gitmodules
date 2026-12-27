@@ -10,9 +10,7 @@
 
 # template-*) at the umbrella root.
 
-
 # Run node .github/scripts/sync-workspace.ts --dry-run to preview.
-
 
 [submodule "BoardGamesWithQuests"]
 	path = archive/BoardGamesWithQuests
@@ -91,6 +89,11 @@
 	url = https://github.com/marius-patrik/DarkFactory.git
 	branch = main
 
+[submodule "DockFlow"]
+	path = DockFlow
+	url = https://github.com/marius-patrik/DockFlow.git
+	branch = main
+
 [submodule "museic"]
 	path = museic
 	url = https://github.com/marius-patrik/museic.git
@@ -104,7 +107,7 @@
 [submodule "private-archive"]
 	path = private/private-archive
 	url = https://github.com/marius-patrik/private-archive.git
-	branch = archive/Wrkbench/agent/wrkbench-native-client-architecture
+	branch = Wrkbench/agent/wrkbench-native-client-architecture
 
 [submodule "template-repo"]
 	path = template-repo
