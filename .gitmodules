@@ -103,7 +103,7 @@
 [submodule "DockFlow"]
 	path = DockFlow
 	url = https://github.com/marius-patrik/DockFlow.git
-	branch = main
+	branch = dev
 
 [submodule "museic"]
 	path = museic
