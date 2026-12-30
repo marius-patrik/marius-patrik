@@ -28,11 +28,12 @@
 !archive/dsh
 !archive/mcplex
 !archive/mssgs
-!archive/template-repo
 !archive/vsc-utils
 !darkfactory-new
 !museic
+!plug
 !private/
 !private/private-agents
 !private/private-archive
 !slop
+!template-repo

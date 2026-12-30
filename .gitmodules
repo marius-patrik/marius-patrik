@@ -72,12 +72,6 @@
 	branch = main
 	update = none
 
-[submodule "template-repo"]
-	path = archive/template-repo
-	url = https://github.com/marius-patrik/template-repo.git
-	branch = main
-	update = none
-
 [submodule "TransparentPhone"]
 	path = archive/TransparentPhone
 	url = https://github.com/marius-patrik/TransparentPhone.git
@@ -93,7 +87,7 @@
 [submodule "DarkFactory"]
 	path = DarkFactory
 	url = https://github.com/marius-patrik/DarkFactory.git
-	branch = main
+	branch = dev
 
 [submodule "darkfactory-new"]
 	path = darkfactory-new
@@ -110,6 +104,11 @@
 	url = https://github.com/marius-patrik/museic.git
 	branch = main
 
+[submodule "plug"]
+	path = plug
+	url = https://github.com/marius-patrik/plug.git
+	branch = main
+
 [submodule "private-agents"]
 	path = private/private-agents
 	url = https://github.com/marius-patrik/private-agents.git
@@ -123,4 +122,9 @@
 [submodule "slop"]
 	path = slop
 	url = https://github.com/marius-patrik/slop.git
+	branch = main
+
+[submodule "template-repo"]
+	path = template-repo
+	url = https://github.com/marius-patrik/template-repo.git
 	branch = main
